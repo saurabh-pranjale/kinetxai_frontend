@@ -22,13 +22,17 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 10px 15px;
+  padding: 10px 12px;
   border-radius: 50px;
   background-color: #e6eaf1;
   border-radius: 50px;
-  font-size: 14px;
+  font-size: 10px;
   color: grey;
   cursor: pointer;
+}
+.sidebar .new-chat img{
+  height: 1rem;
+  width: 1rem;
 }
 
 .sidebar .recent {
@@ -65,6 +69,13 @@
 .sidebar .bottom-item {
   padding-right: 10px;
   cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.sidebar .bottom-item img{
+  height: 1rem;
+  width: 1rem;
+ 
 }
 
 @media (max-width: 640px) {
