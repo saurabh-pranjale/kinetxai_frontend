@@ -22,7 +22,7 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 10px 12px;
+  padding: 8px 8px;
   border-radius: 50px;
   background-color: #e6eaf1;
   border-radius: 50px;
@@ -30,7 +30,8 @@
   color: grey;
   cursor: pointer;
 }
-.sidebar .new-chat img{
+
+.sidebar .new-chat img {
   height: 1rem;
   width: 1rem;
 }
@@ -72,10 +73,10 @@
   font-size: 0.9rem;
 }
 
-.sidebar .bottom-item img{
+.sidebar .bottom-item img {
   height: 1rem;
   width: 1rem;
- 
+
 }
 
 @media (max-width: 640px) {
